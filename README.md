@@ -2,7 +2,7 @@
 
 ## About This Repository
 
-This repository contains my C programming practice programs and exercises .
+This repository contains my C programming practice programs and projects .
 
 I created this repository to document my learning journey, practice programming concepts, and improve my problem-solving skills through hands-on coding.
 
