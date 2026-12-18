@@ -1,10 +1,22 @@
 #include<stdio.h>
 #include<stdbool.h>
 #include<string.h>
+//A structure (struct) is a user-defined data type in C 
+//that groups multiple variables of different data types under a single name.
+//It is used to store related information together.
 
-//struct= A custom container that holds multiple
-//        pieces of related information.
-//        similar to objects in other languages..
+/*
+Important Points for Exam
+1. struct is a user-defined data type.
+2. It can store members of different data types.
+3. Structure members are accessed using the dot (.) operator.
+4. typedef can simplify structure declarations.
+5. strcpy() is used to copy strings into character arrays.
+6. A structure can be initialized during declaration or assigned values individually.
+7. Structures can be passed to functions as arguments.
+8. Each structure variable has its own copy of the members.
+
+*/
 
 /*struct Student
 {
@@ -44,8 +56,11 @@ int main()
     Student student4={0}; 
     //we have initialised student4 then we will
     //manually assign value.
+    //- Initializes all members to zero (or equivalent null values).
+    //- Values can be assigned manually afterward.
 
     strcpy(student4.name,"goldy");
+    //strcpy() is used to copy a string into a character array.
     student4.age =34;
     student4.gpa=4.0;
     student4.isfulltime =true;

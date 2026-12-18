@@ -1,8 +1,9 @@
 #include<stdio.h>
 
 
-//array of structs= Array where each element contains a
-//struct() helps organise and groups together related data
+//An array of structures is an array in which each element is a structure variable. 
+//It is used to store multiple records containing related information.
+
 
 /*
 

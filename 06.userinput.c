@@ -13,6 +13,23 @@ int main()
     
     */
 
+    
+    /*
+
+    char s[] = "Hello";
+
+    Index:      0    1    2    3    4     5
+    Character:  H    e    l    l    o    '\0'
+
+    strlen(s) = 5
+    sizeof(s) = 6
+ 
+    A string is a character array ending with the null character ('\0').
+    
+    
+    
+    */
+
 
 
     printf("Enter your age:");
@@ -73,5 +90,98 @@ int main()
     printf("%s\n",name);
 
     return 0;
+
+    /*
+    - fgets() can store the Enter key's newline ('\n') in the string.
+    - strlen(str) gives the length of the string.
+    - strlen(str)-1 points to the last character.
+    - Replacing it with '\0' removes the newline.
+    
+    
+    
+    */
+
+ /*
+    
+ Q5 (a) – STRINGS IN C
+ (5 Marks)
+
+ 1. What is a String?
+
+ A string in C is a sequence of characters terminated by a null character ('\0'). It is stored using a character array.
+
+ Example:
+ char str[6] = "Hello";
+
+
+ 2. How is a String Stored?
+
+ • Characters are stored in consecutive memory locations.
+ • Each character occupies one byte.
+ • The last character is the null character ('\0'), which marks the end of the string.
+
+ Memory Representation of "Hello":
+
+ H    e    l    l    o    \0
+ 0    1    2    3    4     5
+
+
+ 3. String Input / Output Functions
+
+ 1. gets()
+   - Reads a string from the keyboard, including spaces.
+   - Unsafe; avoid in modern C.
+
+   Example: gets(str);
+
+ 2. puts()
+   - Displays a string and automatically moves to the next line.
+
+   Example: puts(str);
+
+ 3. fgets()
+   - Reads a string with a size limit.
+   - Can read spaces and is safer than gets().
+
+   Example: fgets(str, 50, stdin);
+
+ 4. printf()
+   - Displays a string using the %s format specifier.
+
+   Example: printf("%s", str);
+
+
+ 4. Small Example Program
+
+ #include <stdio.h>
+
+ int main()
+ {
+    char str[50];
+
+    printf("Enter a string: ");
+    fgets(str, 50, stdin);
+
+    printf("String is: ");
+    printf("%s", str);
+
+    return 0;
+ }
+
+
+ Remember:
+ String = Character Array + '\0'
+
+ • Use fgets() for safer input.
+ • Use puts() or printf() for output.
+
+ Exam Note:
+ gets() is commonly mentioned in older textbooks,
+ but it is unsafe and removed from modern C.
+ Use fgets() in practical code.
+
+    
+    
+ */
 
 }

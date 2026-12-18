@@ -5,7 +5,7 @@
 int main()
 {
     bool isstudent=true;
-
+    //if(isstudent)
     if(isstudent==true)
     {
         printf("You are a student");

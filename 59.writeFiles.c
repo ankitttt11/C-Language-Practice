@@ -17,9 +17,9 @@ Mode	Meaning
 "w"	    Write to a file (creates or overwrites it)
 "a"	    Append data at the end of a file
 
-
-
-
+- FILE is a data type defined inside stdio.h.
+- *pFile is a pointer variable.
+- This pointer stores the address of a FILE object associated with the file you're working with.
 
 
 */

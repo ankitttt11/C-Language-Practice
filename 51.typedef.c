@@ -2,8 +2,10 @@
 
 typedef int Number;
 typedef char string[50];
+//Here, string represents a character array of size 50
 // typedef char* string; if we use pointer then we dont need to specify the size
 typedef char initials[3];// 2+1(\0)
+//Here, initials represents a character array of size 3 (2 characters + \0).
 int main()
 {
     //typedef=reserved keyword that gives an existing datatype a "nickname"
